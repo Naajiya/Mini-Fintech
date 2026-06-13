@@ -80,7 +80,7 @@ export default function useFintechItems() {
     },
     {
       title: "Top Category",
-      amount: topCategory as any, // or change TotalViews.amount to string | number
+      amount: topCategory as any,
       icon: "fa-regular fa-money-bill-1",
       iconColor: "text-orange-600",
     },
